@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\MASSIVE\\Desktop\\hadhod\\course 14\\windo form\\Tic_Tac_Toe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77A9326E-FE8C-4F32-A400-2C681C7A2AF8}|Tic_Tac_Toe.csproj|c:\\users\\massive\\desktop\\hadhod\\course 14\\windo form\\tic_tac_toe\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{77A9326E-FE8C-4F32-A400-2C681C7A2AF8}|Tic_Tac_Toe.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{77A9326E-FE8C-4F32-A400-2C681C7A2AF8}|Tic_Tac_Toe.csproj|c:\\users\\massive\\desktop\\hadhod\\course 14\\windo form\\tic_tac_toe\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77A9326E-FE8C-4F32-A400-2C681C7A2AF8}|Tic_Tac_Toe.csproj|solutionrelative:form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\MASSIVE\\Desktop\\hadhod\\course 14\\windo form\\Tic_Tac_Toe\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\MASSIVE\\Desktop\\hadhod\\course 14\\windo form\\Tic_Tac_Toe\\Form1.cs",
+              "RelativeToolTip": "Form1.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-16T14:44:07.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\MASSIVE\\Desktop\\hadhod\\course 14\\windo form\\Tic_Tac_Toe\\Form1.cs",
+              "RelativeDocumentMoniker": "Form1.cs",
+              "ToolTip": "C:\\Users\\MASSIVE\\Desktop\\hadhod\\course 14\\windo form\\Tic_Tac_Toe\\Form1.cs [Design]",
+              "RelativeToolTip": "Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T21:39:57.121Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

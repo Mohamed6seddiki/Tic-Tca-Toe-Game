@@ -1,0 +1,10 @@
+C:\Users\MASSIVE\Desktop\hadhod\course 14\windo form\Tic_Tac_Toe\bin\Debug\Tic_Tac_Toe.exe.config
+C:\Users\MASSIVE\Desktop\hadhod\course 14\windo form\Tic_Tac_Toe\bin\Debug\Tic_Tac_Toe.exe
+C:\Users\MASSIVE\Desktop\hadhod\course 14\windo form\Tic_Tac_Toe\bin\Debug\Tic_Tac_Toe.pdb
+C:\Users\MASSIVE\Desktop\hadhod\course 14\windo form\Tic_Tac_Toe\obj\Debug\Tic_Tac_Toe.csproj.AssemblyReference.cache
+C:\Users\MASSIVE\Desktop\hadhod\course 14\windo form\Tic_Tac_Toe\obj\Debug\Tic_Tac_Toe.Tic_Tac_Toe.resources
+C:\Users\MASSIVE\Desktop\hadhod\course 14\windo form\Tic_Tac_Toe\obj\Debug\Tic_Tac_Toe.Properties.Resources.resources
+C:\Users\MASSIVE\Desktop\hadhod\course 14\windo form\Tic_Tac_Toe\obj\Debug\Tic_Tac_Toe.csproj.GenerateResource.cache
+C:\Users\MASSIVE\Desktop\hadhod\course 14\windo form\Tic_Tac_Toe\obj\Debug\Tic_Tac_Toe.csproj.CoreCompileInputs.cache
+C:\Users\MASSIVE\Desktop\hadhod\course 14\windo form\Tic_Tac_Toe\obj\Debug\Tic_Tac_Toe.exe
+C:\Users\MASSIVE\Desktop\hadhod\course 14\windo form\Tic_Tac_Toe\obj\Debug\Tic_Tac_Toe.pdb
